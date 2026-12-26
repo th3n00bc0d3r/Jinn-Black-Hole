@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <AssemblyName>JinnBlackHole</AssemblyName>
+    <RootNamespace>BlackHole</RootNamespace>
+    <Version>1.0.0</Version>
+    <Product>Jinn Black Hole</Product>
+    <AssemblyTitle>Jinn Black Hole</AssemblyTitle>
+    <Company>Jinn Widgets</Company>
+    <Copyright>Copyright (c) 2026 Muhammad Bilal</Copyright>
+    <ApplicationIcon>BlackHole.ico</ApplicationIcon>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PlatformTarget>x64</PlatformTarget>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <NoWarn>$(NoWarn);WFO0003</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="BlackHole.hlsl" LogicalName="BlackHole.hlsl" />
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+  </ItemGroup>
+</Project>
